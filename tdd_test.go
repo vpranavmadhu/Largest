@@ -10,3 +10,11 @@ func TestLargestNumber(t *testing.T) {
 	}
 
 }
+
+func TestLargestNumber2(t *testing.T) {
+	actual := getLargest(4, 10, 3)
+	expected := 10
+	if actual != expected {
+		t.Errorf("Expected 3 as largest among but got %d", actual)
+	}
+}
