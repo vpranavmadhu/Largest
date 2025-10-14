@@ -4,22 +4,18 @@ import "fmt"
 
 func getLargest(a, b, c int) int {
 
-	if a > b {
-		if a > c {
-			return a
-		} else {
-			return c
-		}
-	} else {
-		if b > c {
-			return b
-		} else {
-			return c
-		}
+	largestNum := a
+
+	if b > largestNum {
+		largestNum = b
+	}
+	if c > largestNum {
+		largestNum = c
 	}
 
+	return largestNum
 }
 
 func main() {
-	fmt.Println(getLargest(5, 10, 14))
+	fmt.Println(getLargest(17, 16, 17))
 }
