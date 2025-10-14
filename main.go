@@ -1,11 +1,25 @@
 package main
 
+import "fmt"
+
 func getLargest(a, b, c int) int {
 
-	return 3
+	if a > b {
+		if a > c {
+			return a
+		} else {
+			return c
+		}
+	} else {
+		if b > c {
+			return b
+		} else {
+			return c
+		}
+	}
 
 }
 
 func main() {
-	getLargest(1, 2, 3)
+	fmt.Println(getLargest(5, 10, 14))
 }
